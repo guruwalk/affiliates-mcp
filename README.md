@@ -90,7 +90,7 @@ Only tours with at least one bookable session in the date range are listed. Send
 }
 ```
 
-`image_url` can be an empty string when the tour has no image.
+`image_url` can be an empty string when the tour has no image. How you may use it: see [Tour images](#tour-images).
 
 Errors: `No destination found for '<destination>'`, `Destination data not found`, `Invalid date format, use YYYY-MM-DD` (an impossible month or day, such as `2026-13-45`).
 
@@ -184,6 +184,15 @@ Errors: `Date range cannot exceed 180 days`, `Tour not found`, `Invalid date for
 ## Attribution
 
 Every `url` and `booking_url` the tools return already carries your affiliate code as `ref=<your username>`. Keep it in the links you show to the traveller: a booking is only attributed through a link that carries it. Your API key never goes in a link.
+
+## Tour images
+
+The photo in `image_url` belongs to the guide, who uploads it for their own tour. You may use it only to promote the tour it belongs to:
+
+- Show each photo only with its own tour, together with that tour's `url`. Do not use it out of that context: not as a generic image of walking tours, a city or a category, and never next to, or linking to, a different tour.
+- Load the photo directly from the URL the tools return, hosted on `media.guruwalk.com`. Do not download it or store it on your servers.
+
+Any other use of the photos needs our written permission.
 
 ## Examples
 
