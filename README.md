@@ -129,6 +129,8 @@ Only tours with at least one bookable session in the next 30 days are listed.
 }
 ```
 
+`image_url` can be an empty string when the tour has no image. How you may use it: see [Tour images](#tour-images).
+
 Errors: `Category <id> not found`.
 
 ### check_availability
@@ -189,10 +191,10 @@ Every `url` and `booking_url` the tools return already carries your affiliate co
 
 The photo in `image_url` belongs to the guide, who uploads it for their own tour. You may use it only to promote the tour it belongs to:
 
-- Show each photo only with its own tour, together with that tour's `url`. Do not use it out of that context: not as a generic image of walking tours, a city or a category, and never next to, or linking to, a different tour.
+- Show each photo only with its own tour, together with a link to that same tour (its `url` or a `booking_url`). Do not use it out of that context: not as a generic image of walking tours, a city or a category, and never next to, or linking to, a different tour.
 - Load the photo directly from the URL the tools return, hosted on `media.guruwalk.com`. Do not download it or store it on your servers.
 
-Any other use of the photos needs our written permission.
+Any other use of the photos needs GuruWalk's written permission.
 
 ## Examples
 
